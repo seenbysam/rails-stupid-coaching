@@ -1,0 +1,19 @@
+<div class="container my-5 d-flex justify-content-center">
+  <div class="col-6">
+    <h1>Stupid Coaching</h1>
+    <blockquote class="blockquote alert alert-light">
+      <p><%= params[:question] %></p>
+      <footer class="blockquote-footer"><cite>You</cite></footer>
+    </blockquote>
+    <blockquote class="blockquote alert alert-warning">
+      <% if params[:question] == "I am going to work" %>
+      <p><strong>Great!</strong></p>
+      <% elsif params[:question] != nil && params[:question].include?("?") %>
+      <p>Silly question, get dressed and go to work!</p>
+      <% elsif params[:question] != "I am going to work" %>
+      <p>I don't care, get dressed and go to work!</p>
+      <% end %>
+      <footer class="blockquote-footer"><cite>Your coach</cite></footer>
+    </blockquote>
+    <%= link_to "Ask another question", :ask  %>
+</div>

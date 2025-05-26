@@ -8,3 +8,7 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+a, a:active {
+  text-decoration: none;
+  color: rgb(59, 41, 163)
+}
